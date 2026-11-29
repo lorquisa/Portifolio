@@ -206,6 +206,21 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
 
+    .card.centered {
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .card.centered .card-body {
+      flex: 0 1 auto;
+    }
+
+    .card.centered .arrow {
+      position: absolute;
+      right: 14px;
+    }
+
     .card:hover {
       transform: translateY(-2px);
       box-shadow: var(--shadow-hover);
@@ -393,7 +408,7 @@
     <!-- PERFIL -->
     <header class="profile">
       <div class="avatar-wrap">
-        <img class="avatar" src="img/perfil.jpg" alt="Terça (@pqterca)" onerror="this.style.opacity='0'" />
+        <img class="avatar" src="img/perfil.jpg" alt="Terça (@pqterca)" />
       </div>
       <h1>Terça</h1>
       <div class="handle">@pqterca</div>
@@ -467,7 +482,7 @@
           <img src="img/libano.png" alt="Faculdade Líbano" onerror="this.style.display='none'" />
         </div>
         <div class="card-body">
-          <span class="badge purple">3 Pós pelo preço de 1 (MEC)</span>
+          <span class="badge purple">3 Pós pelo preço de 1</span>
           <div class="card-title">Faculdade Líbano</div>
           <div class="card-desc">Faça 3 pós-graduações EAD pelo preço de uma (reconhecido pelo MEC) usando meu link oficial.</div>
         </div>
@@ -503,7 +518,7 @@
     <!-- SEÇÃO 3: COMERCIAL & ACADÊMICO -->
     <div class="section-title">Comercial & Acadêmico</div>
     <div class="list">
-      <a class="card featured" href="midia-kit-2027.pdf" target="_blank" rel="noopener">
+      <a class="card featured centered" href="midia-kit-2027.pdf" target="_blank" rel="noopener">
         <div class="thumb coral">📊</div>
         <div class="card-body">
           <div class="card-title">Mídia Kit 2027</div>
@@ -511,7 +526,7 @@
         <div class="arrow">›</div>
       </a>
 
-      <a class="card" href="https://www.linkedin.com/in/lucasorquisa/" target="_blank" rel="noopener">
+      <a class="card centered" href="https://www.linkedin.com/in/lucasorquisa/" target="_blank" rel="noopener">
         <div class="thumb purple">
           <img src="img/linkedin.png" alt="LinkedIn" onerror="this.style.display='none'" />
         </div>
@@ -521,7 +536,7 @@
         <div class="arrow">›</div>
       </a>
 
-      <a class="card" href="http://lattes.cnpq.br/1403836507676666" target="_blank" rel="noopener">
+      <a class="card centered" href="http://lattes.cnpq.br/1403836507676666" target="_blank" rel="noopener">
         <div class="thumb yellow">
           <img src="img/lattes.png" alt="Currículo Lattes" onerror="this.style.display='none'" />
         </div>
